@@ -114,9 +114,16 @@ namespace ExpressBooks.AccountantApp.ViewModels
         {
             string? dbPath = null;
             // Try to locate CompanyContext via loaded assemblies (avoid hard dependency)
-            var ctxType = AppDomain.CurrentDomain.GetAssemblies()
-                .Select(a => a.GetType("ExpressBooks.Shared.UI.CompanyContext"))
-                .FirstOrDefault(t => t != null);
+            Type? ctxType = null;
+            try
+            {
+                ctxType = AppDomain.CurrentDomain.GetAssemblies()
+                    .SelectMany(a => {
+                        try { return a.GetTypes(); } catch { return Array.Empty<Type>(); }
+                    })
+                    .FirstOrDefault(t => string.Equals(t.Name, "CompanyContext", StringComparison.Ordinal));
+            }
+            catch { ctxType = null; }
             if (ctxType != null)
             {
                 var prop = ctxType.GetProperty("CurrentDbPath", BindingFlags.Public | BindingFlags.Static);
@@ -158,7 +165,25 @@ namespace ExpressBooks.AccountantApp.ViewModels
                                         int userIdx = (int)(getOrdinal?.Invoke(disposable, new object[] { "User" }) ?? -1);
                                         int actionIdx = (int)(getOrdinal?.Invoke(disposable, new object[] { "Action" }) ?? -1);
                                         int detailsIdx = (int)(getOrdinal?.Invoke(disposable, new object[] { "Details" }) ?? -1);
-                                        DateTime ts = tsIdx >= 0 ? (DateTime)(getDateTime?.Invoke(disposable, new object[] { tsIdx }) ?? DateTime.MinValue) : DateTime.MinValue;
+                                        DateTime ts = DateTime.MinValue;
+                                        if (tsIdx >= 0)
+                                        {
+                                            try
+                                            {
+                                                var dtObj = getDateTime?.Invoke(disposable, new object[] { tsIdx });
+                                                if (dtObj is DateTime dt) ts = dt;
+                                                else
+                                                {
+                                                    var s = getString?.Invoke(disposable, new object[] { tsIdx }) as string;
+                                                    if (!string.IsNullOrEmpty(s) && DateTime.TryParse(s, out var parsed)) ts = parsed;
+                                                }
+                                            }
+                                            catch
+                                            {
+                                                var s = getString?.Invoke(disposable, new object[] { tsIdx }) as string;
+                                                if (!string.IsNullOrEmpty(s) && DateTime.TryParse(s, out var parsed)) ts = parsed;
+                                            }
+                                        }
                                         string user = userIdx >= 0 ? (string)(getString?.Invoke(disposable, new object[] { userIdx }) ?? string.Empty) : string.Empty;
                                         string action = actionIdx >= 0 ? (string)(getString?.Invoke(disposable, new object[] { actionIdx }) ?? string.Empty) : string.Empty;
                                         string details = detailsIdx >= 0 ? (string)(getString?.Invoke(disposable, new object[] { detailsIdx }) ?? string.Empty) : string.Empty;

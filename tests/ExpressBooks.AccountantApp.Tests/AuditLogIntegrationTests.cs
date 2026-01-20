@@ -49,10 +49,18 @@ namespace ExpressBooks.AccountantApp.Tests
                     try { Assembly.LoadFrom(sharedPath); } catch { }
                 }
 
-                // Try to set CompanyContext.CurrentDbPath via reflection
-                var ctxType = AppDomain.CurrentDomain.GetAssemblies()
-                    .Select(a => a.GetType("ExpressBooks.Shared.UI.CompanyContext"))
-                    .FirstOrDefault(t => t != null);
+                // Try to set CompanyContext.CurrentDbPath via reflection (handle different namespaces)
+                Type? ctxType = null;
+                try
+                {
+                    ctxType = AppDomain.CurrentDomain.GetAssemblies()
+                        .SelectMany(a => {
+                            try { return a.GetTypes(); } catch { return Array.Empty<Type>(); }
+                        })
+                        .FirstOrDefault(t => string.Equals(t.Name, "CompanyContext", StringComparison.Ordinal));
+                }
+                catch { ctxType = null; }
+
                 if (ctxType != null)
                 {
                     var prop = ctxType.GetProperty("CurrentDbPath", BindingFlags.Public | BindingFlags.Static);
