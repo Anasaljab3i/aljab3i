@@ -23,9 +23,34 @@ class Program
             if (File.Exists(log)) File.Delete(log);
             var asm = Assembly.LoadFrom(candidate);
             var types = asm.GetTypes();
-            // prepare a minimal DI container with defaults for common primitive/reference types
+            // prepare a minimal DI container and register common app types and viewmodels
             var services = new Microsoft.Extensions.DependencyInjection.ServiceCollection();
             services.AddSingleton<string>(string.Empty);
+
+            // Register any ViewModel types from the app assembly so DI resolution can provide them.
+            try
+            {
+                var vmTypes = asm.GetTypes().Where(t => t.IsClass && !t.IsAbstract && t.Name.EndsWith("ViewModel"));
+                foreach (var vt in vmTypes)
+                {
+                    services.AddTransient(vt);
+                }
+            }
+            catch { }
+
+            // If ExpressBooks.Shared.UI.CompanyContext is available in loaded assemblies, register it as a singleton placeholder type
+            try
+            {
+                var ctxType = AppDomain.CurrentDomain.GetAssemblies()
+                    .Select(a => a.GetType("ExpressBooks.Shared.UI.CompanyContext"))
+                    .FirstOrDefault(t => t != null);
+                if (ctxType != null)
+                {
+                    services.AddSingleton(ctxType, Activator.CreateInstance(ctxType) ?? new object());
+                }
+            }
+            catch { }
+
             var provider = services.BuildServiceProvider();
 
             foreach (var t in types.Where(t => !t.IsAbstract && (typeof(System.Windows.FrameworkElement).IsAssignableFrom(t) || typeof(System.Windows.Window).IsAssignableFrom(t)) && (t.Namespace?.Contains("Views") ?? false)))

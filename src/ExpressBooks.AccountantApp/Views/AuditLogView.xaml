@@ -13,8 +13,14 @@
         <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
             <TextBlock Text="Audit Log" FontSize="24" FontWeight="Bold" VerticalAlignment="Center"/>
             <TextBox x:Name="SearchBox" Width="220" Margin="24,0,0,0" VerticalAlignment="Center" TextChanged="SearchBox_TextChanged"/>
+            <Button Content="Clear" Margin="12,0,0,0" VerticalAlignment="Center" Command="{Binding ClearFilterCommand}">
+                <Button.ToolTip>Clear search filter</Button.ToolTip>
+            </Button>
+            <Button Content="Export" Margin="8,0,0,0" VerticalAlignment="Center" Command="{Binding ExportCommand}">
+                <Button.ToolTip>Export audit log to CSV</Button.ToolTip>
+            </Button>
         </StackPanel>
-        <DataGrid Grid.Row="1" ItemsSource="{Binding FilteredEntries}" AutoGenerateColumns="False" CanUserAddRows="False" IsReadOnly="True">
+        <DataGrid Grid.Row="1" ItemsSource="{Binding FilteredView}" AutoGenerateColumns="False" CanUserAddRows="False" IsReadOnly="True">
             <DataGrid.Columns>
                 <DataGridTextColumn Header="Timestamp" Binding="{Binding Timestamp, StringFormat=G}" Width="2*"/>
                 <DataGridTextColumn Header="User" Binding="{Binding User}" Width="*"/>

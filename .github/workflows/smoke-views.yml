@@ -25,6 +25,16 @@ jobs:
       - name: Build solution
         run: dotnet build ExpressBooks.slnx --configuration Release --no-restore
 
+      - name: Run AccountantApp tests
+        run: dotnet test tests/ExpressBooks.AccountantApp.Tests/ExpressBooks.AccountantApp.Tests.csproj --configuration Release --no-build --logger "trx;LogFileName=accountantapp_tests.trx"
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: accountantapp-test-results
+          path: tests/ExpressBooks.AccountantApp.Tests/**/accountantapp_tests.trx
+
       - name: Build smoke tool
         run: dotnet build tools/smoke-views/SmokeViews.csproj --configuration Release --no-restore
 
