@@ -10,6 +10,7 @@
     <Project Path="src/ExpressBooks.Transfer/ExpressBooks.Transfer.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/ExpressBooks.AccountantApp.Tests/ExpressBooks.AccountantApp.Tests.csproj" />
     <Project Path="tests/ExpressBooks.Core.Tests/ExpressBooks.Core.Tests.csproj" />
     <Project Path="tests/ExpressBooks.Infrastructure.Tests/ExpressBooks.Infrastructure.Tests.csproj" />
   </Folder>
