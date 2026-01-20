@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ExpressBooks.Transfer/1.0.0": {
+        "dependencies": {
+          "ExpressBooks.Core": "1.0.0",
+          "ExpressBooks.Licensing": "1.0.0"
+        },
+        "runtime": {
+          "ExpressBooks.Transfer.dll": {}
+        }
+      },
+      "ExpressBooks.Core/1.0.0": {
+        "runtime": {
+          "ExpressBooks.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ExpressBooks.Licensing/1.0.0": {
+        "dependencies": {
+          "ExpressBooks.Core": "1.0.0"
+        },
+        "runtime": {
+          "ExpressBooks.Licensing.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ExpressBooks.Transfer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ExpressBooks.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ExpressBooks.Licensing/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

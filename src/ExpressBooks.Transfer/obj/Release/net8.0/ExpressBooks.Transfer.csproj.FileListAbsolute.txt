@@ -1,0 +1,17 @@
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\bin\Release\net8.0\ExpressBooks.Transfer.deps.json
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\bin\Release\net8.0\ExpressBooks.Transfer.dll
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\bin\Release\net8.0\ExpressBooks.Transfer.pdb
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\bin\Release\net8.0\ExpressBooks.Core.dll
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\bin\Release\net8.0\ExpressBooks.Licensing.dll
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\bin\Release\net8.0\ExpressBooks.Core.pdb
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\bin\Release\net8.0\ExpressBooks.Licensing.pdb
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\obj\Release\net8.0\ExpressBooks.Transfer.csproj.AssemblyReference.cache
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\obj\Release\net8.0\ExpressBooks.Transfer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\obj\Release\net8.0\ExpressBooks.Transfer.AssemblyInfoInputs.cache
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\obj\Release\net8.0\ExpressBooks.Transfer.AssemblyInfo.cs
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\obj\Release\net8.0\ExpressBooks.Transfer.csproj.CoreCompileInputs.cache
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\obj\Release\net8.0\ExpressB.10BEBF7E.Up2Date
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\obj\Release\net8.0\ExpressBooks.Transfer.dll
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\obj\Release\net8.0\refint\ExpressBooks.Transfer.dll
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\obj\Release\net8.0\ExpressBooks.Transfer.pdb
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Transfer\obj\Release\net8.0\ref\ExpressBooks.Transfer.dll

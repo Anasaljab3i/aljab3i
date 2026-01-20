@@ -1,0 +1,39 @@
+name: Smoke Views
+
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+
+jobs:
+  smoke-views:
+    name: Run smoke-views
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v3
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Restore solution
+        run: dotnet restore ExpressBooks.slnx
+
+      - name: Build solution
+        run: dotnet build ExpressBooks.slnx --configuration Release --no-restore
+
+      - name: Build smoke tool
+        run: dotnet build tools/smoke-views/SmokeViews.csproj --configuration Release --no-restore
+
+      - name: Run smoke tool
+        run: dotnet run --project tools/smoke-views/SmokeViews.csproj --configuration Release --no-build
+
+      - name: Upload smoke.log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-log
+          path: tools/smoke-views/smoke.log

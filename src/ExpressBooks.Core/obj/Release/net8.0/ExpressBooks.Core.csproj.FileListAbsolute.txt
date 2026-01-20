@@ -1,0 +1,11 @@
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Core\bin\Release\net8.0\ExpressBooks.Core.deps.json
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Core\bin\Release\net8.0\ExpressBooks.Core.dll
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Core\bin\Release\net8.0\ExpressBooks.Core.pdb
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Core\obj\Release\net8.0\ExpressBooks.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Core\obj\Release\net8.0\ExpressBooks.Core.AssemblyInfoInputs.cache
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Core\obj\Release\net8.0\ExpressBooks.Core.AssemblyInfo.cs
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Core\obj\Release\net8.0\ExpressBooks.Core.csproj.CoreCompileInputs.cache
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Core\obj\Release\net8.0\ExpressBooks.Core.dll
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Core\obj\Release\net8.0\refint\ExpressBooks.Core.dll
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Core\obj\Release\net8.0\ExpressBooks.Core.pdb
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Core\obj\Release\net8.0\ref\ExpressBooks.Core.dll

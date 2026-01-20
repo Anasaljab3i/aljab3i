@@ -1,0 +1,59 @@
+<UserControl x:Class="ExpressBooks.AccountantApp.Views.DashboardView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    mc:Ignorable="d"
+    d:DesignHeight="400" d:DesignWidth="600">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Dashboard" FontSize="24" FontWeight="Bold" Margin="0,0,0,12"/>
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <!-- Left: Account summary widgets -->
+            <StackPanel Grid.Column="0" Orientation="Vertical" Margin="0,0,16,0">
+                <Border Background="#F0F8FF" CornerRadius="8" Padding="12" Margin="0,0,0,12">
+                    <StackPanel>
+                        <TextBlock Text="Bank Accounts" FontWeight="Bold" FontSize="16"/>
+                        <TextBlock Text="Total Balance: $12,345.67" FontSize="20" FontWeight="Bold" Foreground="#2E8B57"/>
+                    </StackPanel>
+                </Border>
+                <Border Background="#FFF8E1" CornerRadius="8" Padding="12" Margin="0,0,0,12">
+                    <StackPanel>
+                        <TextBlock Text="Receivables" FontWeight="Bold" FontSize="16"/>
+                        <TextBlock Text="$2,100.00" FontSize="20" FontWeight="Bold" Foreground="#FF9800"/>
+                    </StackPanel>
+                </Border>
+                <Border Background="#E1F5FE" CornerRadius="8" Padding="12">
+                    <StackPanel>
+                        <TextBlock Text="Payables" FontWeight="Bold" FontSize="16"/>
+                        <TextBlock Text="$1,500.00" FontSize="20" FontWeight="Bold" Foreground="#0288D1"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+            <!-- Right: Alerts and reminders -->
+            <StackPanel Grid.Column="1" Orientation="Vertical">
+                <Border Background="#FFEBEE" CornerRadius="8" Padding="12" Margin="0,0,0,12">
+                    <StackPanel>
+                        <TextBlock Text="Reminders" FontWeight="Bold" FontSize="16"/>
+                        <TextBlock Text="Payroll due in 3 days" FontSize="14"/>
+                        <TextBlock Text="2 bills overdue" FontSize="14"/>
+                    </StackPanel>
+                </Border>
+                <Border Background="#E8F5E9" CornerRadius="8" Padding="12">
+                    <StackPanel>
+                        <TextBlock Text="Recent Activity" FontWeight="Bold" FontSize="16"/>
+                        <TextBlock Text="Deposit: $1,000.00" FontSize="14"/>
+                        <TextBlock Text="Invoice paid: $500.00" FontSize="14"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</UserControl>

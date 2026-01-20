@@ -1,0 +1,17 @@
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\bin\Debug\net8.0\ExpressBooks.Infrastructure.deps.json
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\bin\Debug\net8.0\ExpressBooks.Infrastructure.runtimeconfig.json
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\bin\Debug\net8.0\ExpressBooks.Infrastructure.dll
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\bin\Debug\net8.0\ExpressBooks.Core.dll
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\bin\Debug\net8.0\ExpressBooks.Core.pdb
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\obj\Debug\net8.0\ExpressBooks.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\obj\Debug\net8.0\ExpressBooks.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\obj\Debug\net8.0\ExpressBooks.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\obj\Debug\net8.0\ExpressBooks.Infrastructure.AssemblyInfo.cs
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\obj\Debug\net8.0\ExpressBooks.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\obj\Debug\net8.0\ExpressB.4AE8E400.Up2Date
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\obj\Debug\net8.0\ExpressBooks.Infrastructure.genruntimeconfig.cache
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\bin\Debug\net8.0\ExpressBooks.Infrastructure.pdb
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\obj\Debug\net8.0\ExpressBooks.Infrastructure.dll
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\obj\Debug\net8.0\refint\ExpressBooks.Infrastructure.dll
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\obj\Debug\net8.0\ExpressBooks.Infrastructure.pdb
+C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.Infrastructure\obj\Debug\net8.0\ref\ExpressBooks.Infrastructure.dll

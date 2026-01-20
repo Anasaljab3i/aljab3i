@@ -1,0 +1,43 @@
+<UserControl x:Class="ExpressBooks.AccountantApp.Views.FileExchangeView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    mc:Ignorable="d"
+    d:DesignHeight="400" d:DesignWidth="600">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="File Exchange" FontSize="24" FontWeight="Bold" Margin="0,0,0,12"/>
+        <!-- File list -->
+        <DataGrid Grid.Row="1" ItemsSource="{Binding Files}" AutoGenerateColumns="False" CanUserAddRows="False" Margin="0,0,0,8" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="File Name" Binding="{Binding FileName}" Width="2*"/>
+                <DataGridTextColumn Header="Uploaded By" Binding="{Binding UploadedBy}" Width="*"/>
+                <DataGridTextColumn Header="Uploaded At" Binding="{Binding UploadedAt, StringFormat=d}" Width="*"/>
+                <DataGridTextColumn Header="Size" Binding="{Binding Size}" Width="*"/>
+                <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="*"/>
+                <DataGridTemplateColumn Header="Actions" Width="120">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                <Button Content="Download" Margin="2,0" Padding="4,0"/>
+                                <Button Content="Delete" Margin="2,0" Padding="4,0" CommandParameter="{Binding}" Click="DeleteFile_Click"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+        <!-- Upload controls -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,12,0,0" HorizontalAlignment="Left">
+            <TextBox x:Name="UploadFileNameBox" Width="200" Margin="0,0,8,0" ToolTip="File name"/>
+            <TextBox x:Name="UploadByBox" Width="120" Margin="0,0,8,0" ToolTip="Uploader name"/>
+            <TextBox x:Name="UploadSizeBox" Width="80" Margin="0,0,8,0" ToolTip="File size in bytes"/>
+            <Button Content="Upload" Width="80" Click="UploadFile_Click"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

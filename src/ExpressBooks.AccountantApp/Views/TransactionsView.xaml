@@ -1,0 +1,69 @@
+<UserControl x:Class="ExpressBooks.AccountantApp.Views.TransactionsView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    mc:Ignorable="d"
+    d:DesignHeight="400" d:DesignWidth="800">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Transactions" FontSize="24" FontWeight="Bold" Margin="0,0,0,12"/>
+        <!-- Swimlane-style cards for transactions -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <ItemsControl ItemsSource="{Binding Transactions}">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel IsItemsHost="True" Orientation="Horizontal" />
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border Margin="8" Padding="12" Background="#F5F8FA" CornerRadius="8" Width="320" Height="120" BorderBrush="#B0BEC5" BorderThickness="1">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="40"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <StackPanel Grid.Column="0" VerticalAlignment="Center">
+                                    <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE8C8;" FontSize="32" Foreground="#1976D2" HorizontalAlignment="Center"/>
+                                </StackPanel>
+                                <StackPanel Grid.Column="1" Margin="8,0,0,0" VerticalAlignment="Center">
+                                    <TextBlock Text="{Binding Description}" FontWeight="Bold" FontSize="16"/>
+                                    <TextBlock Text="{Binding Id}" FontSize="12" Foreground="#607D8B"/>
+                                    <TextBlock Text="{Binding Date, StringFormat=d}" FontSize="13" Foreground="#607D8B"/>
+                                    <TextBlock Text="{Binding Amount, StringFormat=C}" FontSize="13" Foreground="#388E3C"/>
+                                    <TextBlock Text="{Binding Type}" FontSize="13" Foreground="#90A4AE"/>
+                                </StackPanel>
+                                <Border Grid.ColumnSpan="2" Background="Transparent">
+                                    <Border.ContextMenu>
+                                        <ContextMenu>
+                                            <MenuItem Header="Edit"/>
+                                            <MenuItem Header="Delete" Click="DeleteTransaction_ContextMenu_Click"/>
+                                            <MenuItem Header="View Details"/>
+                                        </ContextMenu>
+                                    </Border.ContextMenu>
+                                </Border>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+        <!-- Add transaction controls -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,12,0,0" HorizontalAlignment="Left">
+            <TextBox x:Name="NewDescriptionBox" Width="180" Margin="0,0,8,0" ToolTip="Description"/>
+            <TextBox x:Name="NewAmountBox" Width="100" Margin="0,0,8,0" ToolTip="Amount"/>
+            <ComboBox x:Name="NewTypeCombo" Width="120" Margin="0,0,8,0">
+                <ComboBoxItem>Journal Entry</ComboBoxItem>
+                <ComboBoxItem>Deposit</ComboBoxItem>
+                <ComboBoxItem>Payment</ComboBoxItem>
+                <ComboBoxItem>Transfer</ComboBoxItem>
+            </ComboBox>
+            <Button Content="Add Transaction" Width="120" Click="AddTransaction_Click"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

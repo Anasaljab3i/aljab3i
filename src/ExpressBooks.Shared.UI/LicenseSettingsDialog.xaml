@@ -1,0 +1,58 @@
+<Window x:Class="ExpressBooks.Shared.UI.LicenseSettingsDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Activation / License Settings" Height="400" Width="500">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0" Margin="0,0,0,8">
+            <TextBlock Text="Activate or manage your license" FontWeight="Bold" FontSize="16" Margin="0,0,0,8"/>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
+                <TextBlock Text="Product Key:" Width="120"/>
+                <TextBox x:Name="ProductKeyBox" Width="220"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
+                <TextBlock Text="Customer Number:" Width="120"/>
+                <TextBox x:Name="CustomerNumberBox" Width="220"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
+                <TextBlock Text="Device ID:" Width="120"/>
+                <TextBox x:Name="DeviceIdBox" Width="220"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
+                <TextBlock Text="Service URL:" Width="120"/>
+                <TextBox x:Name="ServiceUrlBox" Width="220"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
+                <TextBlock Text="Plan:" Width="120"/>
+                <TextBox x:Name="PlanTextBox" Width="220" IsReadOnly="True"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
+                <TextBlock Text="Expiry:" Width="120"/>
+                <TextBox x:Name="ExpiryBox" Width="220" IsReadOnly="True"/>
+            </StackPanel>
+        </StackPanel>
+        <StackPanel Grid.Row="1" Orientation="Vertical" Margin="0,8,0,8">
+            <CheckBox x:Name="PayrollCheck" Content="Enable Payroll Add-on" Margin="0,0,0,4"/>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
+                <TextBlock Text="Payroll Tier:" Width="120"/>
+                <ComboBox x:Name="PayrollTierBox" Width="120">
+                    <ComboBoxItem Content="Payroll-10"/>
+                    <ComboBoxItem Content="Payroll-30"/>
+                    <ComboBoxItem Content="Payroll-Unlimited"/>
+                </ComboBox>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
+                <TextBlock Text="Payroll Key:" Width="120"/>
+                <TextBox x:Name="PayrollKeyBox" Width="220"/>
+            </StackPanel>
+        </StackPanel>
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Activate" Width="100" Margin="0,0,8,0" IsDefault="True" Click="OnActivateClick"/>
+            <Button Content="Cancel" Width="80" IsCancel="True"/>
+        </StackPanel>
+    </Grid>
+</Window>

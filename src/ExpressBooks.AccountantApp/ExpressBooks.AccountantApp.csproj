@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ExpressBooks.Core\ExpressBooks.Core.csproj" />
+    <ProjectReference Include="..\ExpressBooks.Infrastructure\ExpressBooks.Infrastructure.csproj" />
+    <ProjectReference Include="..\ExpressBooks.Licensing\ExpressBooks.Licensing.csproj" />
+    <ProjectReference Include="..\ExpressBooks.Transfer\ExpressBooks.Transfer.csproj" />
+      <ProjectReference Include="..\ExpressBooks.Shared.UI\ExpressBooks.Shared.UI.csproj" />
+    </ItemGroup>
+
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Http" Version="8.0.0" />
+    <PackageReference Include="pythonnet" Version="3.0.5" />
+    <PackageReference Include="UglyToad.PdfPig" Version="1.7.0-custom-5" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,57 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "dotnet build ExpressBooks.slnx",
+			"type": "shell",
+			"command": "dotnet",
+			"args": [
+				"build",
+				"ExpressBooks.slnx"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$msCompile"
+			]
+		},
+		{
+			"label": "dotnet test ExpressBooks.slnx",
+			"type": "shell",
+			"command": "dotnet",
+			"args": [
+				"test",
+				"ExpressBooks.slnx"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$msCompile"
+			]
+		},
+		{
+			"label": "dotnet build ExpressBooks.slnx",
+			"type": "shell",
+			"command": "dotnet",
+			"args": [
+				"build",
+				"ExpressBooks.slnx"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$msCompile"
+			]
+		},
+		{
+			"label": "dotnet test ExpressBooks.slnx",
+			"type": "shell",
+			"command": "dotnet",
+			"args": [
+				"test",
+				"ExpressBooks.slnx"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$msCompile"
+			]
+		}
+	]
+}

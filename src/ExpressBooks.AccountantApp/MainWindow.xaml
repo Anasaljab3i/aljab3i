@@ -1,0 +1,207 @@
+﻿<!-- Cleaned: removed misplaced dashboard markup before <Window> root. -->
+<Window x:Class="ExpressBooks.AccountantApp.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:shared="clr-namespace:ExpressBooks.Shared.UI;assembly=ExpressBooks.Shared.UI"
+    xmlns:scm="clr-namespace:System.ComponentModel;assembly=WindowsBase"
+    mc:Ignorable="d"
+    Title="ExpressBooks Accountant" Height="680" Width="1000">
+    <Window.Resources>
+        <shared:BoolToVisibilityConverter x:Key="BoolToVisibility" />
+        <!-- Theme brushes -->
+        <SolidColorBrush x:Key="AppHeaderBrush" Color="#2D3E50" />
+        <SolidColorBrush x:Key="SidebarBrush" Color="#34495E" />
+        <SolidColorBrush x:Key="AccentBrush" Color="#1976D2" />
+
+        <!-- Header text style -->
+        <Style x:Key="HeaderTitle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="18" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+        </Style>
+
+        <!-- Sidebar button style -->
+        <Style x:Key="SidebarButton" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource SidebarBrush}" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Padding" Value="8,6" />
+            <Setter Property="HorizontalContentAlignment" Value="Left" />
+            <Setter Property="FontSize" Value="15" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#3F5E73" />
+                </Trigger>
+                <Trigger Property="IsPressed" Value="True">
+                    <Setter Property="Background" Value="#2B4B5C" />
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <!-- Small icon text style -->
+        <Style x:Key="IconText" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Segoe MDL2 Assets" />
+            <Setter Property="FontSize" Value="18" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="Margin" Value="0,0,8,0" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+        </Style>
+    </Window.Resources>
+    <DockPanel>
+        <!-- Header -->
+        <Border DockPanel.Dock="Top" Background="#2D3E50" Padding="0,0,0,0">
+            <Grid Height="54">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="320" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="220" />
+                </Grid.ColumnDefinitions>
+                <!-- Company Selector -->
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="12,0,0,0">
+                    <ComboBox x:Name="CompanyComboBox" Width="200" Height="32" Margin="0,0,8,0"
+                              ItemsSource="{Binding CompaniesVM.Companies}"
+                              SelectedValuePath="Id"
+                              SelectedValue="{Binding CompaniesVM.SelectedCompanyId, Mode=TwoWay}"
+                              IsEditable="False"
+                              TextSearch.TextPath="Name"
+                              Background="#F5F5F5">
+                        <ComboBox.Resources>
+                            <CollectionViewSource x:Key="RecentCompaniesView" Source="{Binding CompaniesVM.Companies}">
+                                <CollectionViewSource.SortDescriptions>
+                                    <scm:SortDescription PropertyName="LastOpened" Direction="Descending" />
+                                </CollectionViewSource.SortDescriptions>
+                            </CollectionViewSource>
+                        </ComboBox.Resources>
+                            <ComboBox.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Vertical">
+                                        <TextBlock Text="{Binding Name}" FontWeight="Bold" />
+                                        <TextBlock Text="{Binding OwnerName}" FontSize="11" Foreground="#888888" />
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ComboBox.ItemTemplate>
+                    </ComboBox>
+                    <Button ToolTip="Add Company" Width="36" Height="32" Margin="0,0,4,0" Click="OnAddCompany">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                            <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE710;" FontSize="18" Foreground="#2D3E50"/>
+                        </StackPanel>
+                    </Button>
+                    <Button ToolTip="Open Company" Width="36" Height="32" Margin="0,0,4,0" Click="OnOpenCompany">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                            <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE8A7;" FontSize="18" Foreground="#2D3E50"/>
+                        </StackPanel>
+                    </Button>
+                    <Button ToolTip="Remove Company" Width="36" Height="32" Click="OnRemoveCompany">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+                            <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE74D;" FontSize="18" Foreground="#B71C1C"/>
+                        </StackPanel>
+                    </Button>
+                </StackPanel>
+                <!-- Current Company Display -->
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                    <Border Width="36" Height="36" CornerRadius="18" Background="#FFFFFF22" VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE77B;" Foreground="White" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16"/>
+                    </Border>
+                    <StackPanel Orientation="Vertical" Margin="10,0,0,0" VerticalAlignment="Center">
+                        <TextBlock Text="{Binding CompaniesVM.SelectedCompanyName}" Style="{StaticResource HeaderTitle}" />
+                        <TextBlock Text="{Binding CompaniesVM.SelectedCompany.OwnerName, TargetNullValue=''}" FontSize="12" Foreground="#DDDDDD" />
+                    </StackPanel>
+                </StackPanel>
+                <!-- Profile/License -->
+                <StackPanel Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,0,16,0">
+                    <TextBlock x:Name="LicenseStatusBar" Margin="0,0,12,0" VerticalAlignment="Center" Foreground="White"/>
+                    <Button x:Name="SidebarToggleButton" ToolTip="Toggle Sidebar" Width="36" Height="32" Margin="0,0,6,0" Click="OnToggleSidebar" Background="#34495E" Foreground="White">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE700;" FontSize="18"/>
+                    </Button>
+                    <Button x:Name="ProfileMenuButton" Content="Account" Height="32" Background="#34495E" Foreground="White"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+        <!-- Sidebar -->
+        <Border x:Name="Sidebar" DockPanel.Dock="Left" Background="#34495E" Width="180">
+            <StackPanel>
+                <Button Style="{StaticResource SidebarButton}" Margin="8,12,8,0" Height="40" Click="OnDashboardNav">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Style="{StaticResource IconText}" Text="&#xE80F;" />
+                        <TextBlock Text="Dashboard" />
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource SidebarButton}" Margin="8,0,8,0" Height="40" Click="OnCompaniesNav">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Style="{StaticResource IconText}" Text="&#xE77B;" />
+                        <TextBlock Text="Companies" />
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource SidebarButton}" Margin="8,0,8,0" Height="40" Click="OnClientsNav">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Style="{StaticResource IconText}" Text="&#xE716;" />
+                        <TextBlock Text="Clients" />
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource SidebarButton}" Margin="8,0,8,0" Height="40" Click="OnAccountingNav">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Style="{StaticResource IconText}" Text="&#xE8C7;" />
+                        <TextBlock Text="Accounting" />
+                    </StackPanel>
+                </Button>
+                <Button Style="{StaticResource SidebarButton}" Margin="8,0,8,0" Height="40" Click="OnTransactionsNav">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Style="{StaticResource IconText}" Text="&#xE8C8;" />
+                        <TextBlock Text="Transactions" />
+                    </StackPanel>
+                </Button>
+                <Button Margin="8,0,8,0" Height="40" Click="OnPayrollNav" Background="#34495E" Foreground="White">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE7BE;" FontSize="18" Margin="0,0,8,0"/>
+                        <TextBlock Text="Payroll" FontSize="15"/>
+                    </StackPanel>
+                </Button>
+                <Button Margin="8,0,8,0" Height="40" Click="OnFileExchangeNav" Background="#34495E" Foreground="White">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE8B7;" FontSize="18" Margin="0,0,8,0"/>
+                        <TextBlock Text="File Exchange" FontSize="15"/>
+                    </StackPanel>
+                </Button>
+                <Button Margin="8,0,8,0" Height="40" Click="OnAuditLogNav" Background="#34495E" Foreground="White">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE9D9;" FontSize="18" Margin="0,0,8,0"/>
+                        <TextBlock Text="Audit Log" FontSize="15"/>
+                    </StackPanel>
+                </Button>
+                <Button Margin="8,0,8,0" Height="40" Click="OnInvitationsNav" Background="#34495E" Foreground="White">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE8FA;" FontSize="18" Margin="0,0,8,0"/>
+                        <TextBlock Text="Invitations" FontSize="15"/>
+                    </StackPanel>
+                </Button>
+                <Button Margin="8,0,8,12" Height="40" Click="OnSettingsNav" Background="#34495E" Foreground="White">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE713;" FontSize="18" Margin="0,0,8,0"/>
+                        <TextBlock Text="Settings" FontSize="15"/>
+                    </StackPanel>
+                </Button>
+            </StackPanel>
+        </Border>
+        <!-- Main Panel: Navigation Content -->
+        <ContentControl Content="{Binding CurrentView}" Margin="8" />
+        <!-- Footer -->
+        <Border DockPanel.Dock="Bottom" Background="#F5F5F5" Padding="6">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <TextBlock x:Name="AppInfoBar" Text="ExpressBooks Accountant v1.0" />
+            </StackPanel>
+        </Border>
+    </DockPanel>
+</Window>

@@ -1,0 +1,28 @@
+<Window x:Class="ExpressBooks.AccountantApp.LicenseSettingsDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="License Settings" Height="400" Width="420" WindowStartupLocation="CenterOwner">
+    <StackPanel Margin="20">
+        <TextBlock Text="License Management" FontWeight="Bold" FontSize="18" Margin="0,0,0,12" />
+        <TextBlock Text="Current License ID:" />
+        <TextBox x:Name="LicenseIdBox" IsReadOnly="True" Margin="0,0,0,8" />
+        <TextBlock Text="Product Key:" />
+        <TextBox x:Name="ProductKeyBox" Margin="0,0,0,8" />
+        <TextBlock Text="Customer Number:" />
+        <TextBox x:Name="CustomerNumberBox" Margin="0,0,0,8" />
+        <TextBlock Text="Device ID:" />
+        <TextBox x:Name="DeviceIdBox" Margin="0,0,0,8" />
+        <TextBlock Text="Service URL:" />
+        <TextBox x:Name="ServiceUrlBox" Margin="0,0,0,8" />
+        <TextBlock Text="Plan Details:" />
+        <TextBox x:Name="PlanTextBox" IsReadOnly="True" Margin="0,0,0,8" />
+        <TextBlock Text="Expiry:" />
+        <TextBox x:Name="ExpiryBox" IsReadOnly="True" Margin="0,0,0,8" />
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button Content="Upgrade / Add Payroll" Width="140" Margin="0,0,8,0" Click="OnUpgradeOrAdd" />
+            <Button Content="Revoke License" Width="120" Margin="0,0,8,0" Click="OnRevoke" />
+            <Button Content="Close" Width="80" Click="OnClose" />
+        </StackPanel>
+    </StackPanel>
+</Window>
+<!-- File intentionally left blank. Shared LicenseSettingsDialog is now in ExpressBooks.Shared.UI. -->

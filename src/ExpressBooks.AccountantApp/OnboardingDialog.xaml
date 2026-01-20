@@ -1,0 +1,27 @@
+<Window x:Class="ExpressBooks.AccountantApp.OnboardingDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Company Onboarding" Height="320" Width="400" WindowStartupLocation="CenterOwner">
+    <StackPanel Margin="20">
+        <TextBlock Text="Business Onboarding" FontWeight="Bold" FontSize="18" Margin="0,0,0,12" />
+        <TextBlock Text="Company Name:" />
+        <TextBox x:Name="CompanyNameBox" Margin="0,0,0,8" />
+        <TextBlock Text="Owner Name:" />
+        <TextBox x:Name="OwnerNameBox" Margin="0,0,0,8" />
+        <TextBlock Text="Business Type:" />
+        <ComboBox x:Name="BusinessTypeBox" Margin="0,0,0,8">
+            <ComboBoxItem Content="Sole Proprietorship" />
+            <ComboBoxItem Content="Partnership" />
+            <ComboBoxItem Content="Corporation" />
+            <ComboBoxItem Content="LLC" />
+            <ComboBoxItem Content="Nonprofit" />
+        </ComboBox>
+        <TextBlock Text="Other Details (optional):" />
+        <TextBox x:Name="OtherDetailsBox" Height="60" AcceptsReturn="True"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button Content="OK" Width="80" Margin="0,0,8,0" Click="OnOk" />
+            <Button Content="Cancel" Width="80" Click="OnCancel" />
+        </StackPanel>
+    </StackPanel>
+</Window>
+<!-- File intentionally left blank. Shared OnboardingDialog is now in ExpressBooks.Shared.UI. -->

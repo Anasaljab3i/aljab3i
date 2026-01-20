@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ExpressBooks.AccountantApp/ExpressBooks.AccountantApp.csproj" />
+    <Project Path="src/ExpressBooks.ClientApp/ExpressBooks.ClientApp.csproj" />
+    <Project Path="src/ExpressBooks.Core/ExpressBooks.Core.csproj" />
+    <Project Path="src/ExpressBooks.Infrastructure/ExpressBooks.Infrastructure.csproj" />
+    <Project Path="src/ExpressBooks.LicenseService/ExpressBooks.LicenseService.csproj" />
+    <Project Path="src/ExpressBooks.Licensing/ExpressBooks.Licensing.csproj" />
+    <Project Path="src/ExpressBooks.Shared.UI/ExpressBooks.Shared.UI.csproj" />
+    <Project Path="src/ExpressBooks.Transfer/ExpressBooks.Transfer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ExpressBooks.Core.Tests/ExpressBooks.Core.Tests.csproj" />
+    <Project Path="tests/ExpressBooks.Infrastructure.Tests/ExpressBooks.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,23 @@
+<Window x:Class="ExpressBooks.AccountantApp.CreateCompanyDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Create New Company" Height="180" Width="320" WindowStartupLocation="CenterOwner">
+    <StackPanel Margin="12">
+        <TextBlock Text="Company information" FontWeight="Bold" Margin="0,0,0,8" />
+        <TextBlock Text="Name:" />
+        <TextBox x:Name="CompanyNameBox" Height="26" Margin="0,0,0,8" />
+        <TextBlock Text="Owner (full name):" />
+        <TextBox x:Name="OwnerNameBox" Height="26" Margin="0,0,0,8" />
+        <TextBlock Text="Business type:" />
+        <TextBox x:Name="BusinessTypeBox" Height="26" Margin="0,0,0,8" />
+        <TextBlock Text="Workspace folder (optional):" />
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+            <TextBox x:Name="FolderBox" Height="26" Width="220" />
+            <Button Content="Browse" Width="70" Margin="8,0,0,0" Click="OnBrowse" />
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Create" Width="90" Margin="0,0,8,0" Click="OnOk" />
+            <Button Content="Cancel" Width="90" Click="OnCancel" />
+        </StackPanel>
+    </StackPanel>
+</Window>

@@ -1,0 +1,8 @@
+{
+  "productKey": "FIRM-12345678",
+  "customerNumber": "CUST-1001",
+  "deviceId": "DEV-1",
+  "edition": "AccountantSuite",
+  "planCode": "FIRM",
+  "companyCountRequested": 50
+}

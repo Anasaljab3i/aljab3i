@@ -1,0 +1,498 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.AccountantApp\\ExpressBooks.AccountantApp.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.AccountantApp\\ExpressBooks.AccountantApp.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.AccountantApp\\ExpressBooks.AccountantApp.csproj",
+        "projectName": "ExpressBooks.AccountantApp",
+        "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.AccountantApp\\ExpressBooks.AccountantApp.csproj",
+        "packagesPath": "C:\\Users\\anas_\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.AccountantApp\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\anas_\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj"
+              },
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Infrastructure\\ExpressBooks.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Infrastructure\\ExpressBooks.Infrastructure.csproj"
+              },
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Licensing\\ExpressBooks.Licensing.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Licensing\\ExpressBooks.Licensing.csproj"
+              },
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Shared.UI\\ExpressBooks.Shared.UI.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Shared.UI\\ExpressBooks.Shared.UI.csproj"
+              },
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Transfer\\ExpressBooks.Transfer.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Transfer\\ExpressBooks.Transfer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Python.Runtime": {
+              "target": "Package",
+              "version": "[2.7.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj",
+        "projectName": "ExpressBooks.Core",
+        "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj",
+        "packagesPath": "C:\\Users\\anas_\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\anas_\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Infrastructure\\ExpressBooks.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Infrastructure\\ExpressBooks.Infrastructure.csproj",
+        "projectName": "ExpressBooks.Infrastructure",
+        "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Infrastructure\\ExpressBooks.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\anas_\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\anas_\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Licensing\\ExpressBooks.Licensing.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Licensing\\ExpressBooks.Licensing.csproj",
+        "projectName": "ExpressBooks.Licensing",
+        "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Licensing\\ExpressBooks.Licensing.csproj",
+        "packagesPath": "C:\\Users\\anas_\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Licensing\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\anas_\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Shared.UI\\ExpressBooks.Shared.UI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Shared.UI\\ExpressBooks.Shared.UI.csproj",
+        "projectName": "ExpressBooks.Shared.UI",
+        "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Shared.UI\\ExpressBooks.Shared.UI.csproj",
+        "packagesPath": "C:\\Users\\anas_\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Shared.UI\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\anas_\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj"
+              },
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Infrastructure\\ExpressBooks.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Infrastructure\\ExpressBooks.Infrastructure.csproj"
+              },
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Licensing\\ExpressBooks.Licensing.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Licensing\\ExpressBooks.Licensing.csproj"
+              },
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Transfer\\ExpressBooks.Transfer.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Transfer\\ExpressBooks.Transfer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Transfer\\ExpressBooks.Transfer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Transfer\\ExpressBooks.Transfer.csproj",
+        "projectName": "ExpressBooks.Transfer",
+        "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Transfer\\ExpressBooks.Transfer.csproj",
+        "packagesPath": "C:\\Users\\anas_\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Transfer\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\anas_\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Core\\ExpressBooks.Core.csproj"
+              },
+              "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Licensing\\ExpressBooks.Licensing.csproj": {
+                "projectPath": "C:\\Users\\anas_\\OneDrive\\00\\Accounting Firm\\src\\ExpressBooks.Licensing\\ExpressBooks.Licensing.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

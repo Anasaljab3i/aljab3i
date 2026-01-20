@@ -1,0 +1,26 @@
+<UserControl x:Class="ExpressBooks.AccountantApp.Views.AuditLogView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    mc:Ignorable="d"
+    d:DesignHeight="400" d:DesignWidth="600">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+            <TextBlock Text="Audit Log" FontSize="24" FontWeight="Bold" VerticalAlignment="Center"/>
+            <TextBox x:Name="SearchBox" Width="220" Margin="24,0,0,0" VerticalAlignment="Center" TextChanged="SearchBox_TextChanged"/>
+        </StackPanel>
+        <DataGrid Grid.Row="1" ItemsSource="{Binding FilteredEntries}" AutoGenerateColumns="False" CanUserAddRows="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Timestamp" Binding="{Binding Timestamp, StringFormat=G}" Width="2*"/>
+                <DataGridTextColumn Header="User" Binding="{Binding User}" Width="*"/>
+                <DataGridTextColumn Header="Action" Binding="{Binding Action}" Width="*"/>
+                <DataGridTextColumn Header="Details" Binding="{Binding Details}" Width="2*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</UserControl>

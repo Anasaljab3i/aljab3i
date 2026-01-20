@@ -1,0 +1,93 @@
+<UserControl x:Class="ExpressBooks.AccountantApp.Views.ChartOfAccountsView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    mc:Ignorable="d"
+    d:DesignHeight="400" d:DesignWidth="600">
+    <Grid Margin="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Chart of Accounts" FontSize="24" FontWeight="Bold" Margin="0,0,0,12"/>
+        <!-- Swimlane-style account types -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel Orientation="Vertical" >
+                <!-- Asset Accounts -->
+                <TextBlock Text="Assets" FontWeight="Bold" FontSize="16" Margin="0,12,0,4"/>
+                <ItemsControl ItemsSource="{Binding AssetAccounts}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate><WrapPanel IsItemsHost="True" Orientation="Horizontal" /></ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Margin="8" Padding="10" Background="#E3F2FD" CornerRadius="8" Width="180" Height="80" BorderBrush="#90CAF9" BorderThickness="1">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE8CB;" FontSize="28" Foreground="#1976D2" Margin="0,0,8,0"/>
+                                    <StackPanel>
+                                        <TextBlock Text="{Binding Name}" FontWeight="Bold"/>
+                                        <TextBlock Text="{Binding Code}" FontSize="12" Foreground="#607D8B"/>
+                                        <TextBlock Text="{Binding Type}" FontSize="12" Foreground="#607D8B"/>
+                                        <TextBlock Text="{Binding Balance, StringFormat=C}" FontSize="13" Foreground="#388E3C"/>
+                                    </StackPanel>
+                                </StackPanel>
+                                <Border.ContextMenu>
+                                    <ContextMenu>
+                                        <MenuItem Header="Edit" />
+                                        <MenuItem Header="Delete" Click="DeleteAccount_ContextMenu_Click" />
+                                        <MenuItem Header="View Transactions" />
+                                    </ContextMenu>
+                                </Border.ContextMenu>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <!-- Repeat for Liabilities, Equity, Income, Expenses -->
+                <TextBlock Text="Liabilities" FontWeight="Bold" FontSize="16" Margin="0,16,0,4"/>
+                <ItemsControl ItemsSource="{Binding LiabilityAccounts}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate><WrapPanel IsItemsHost="True" Orientation="Horizontal" /></ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Margin="8" Padding="10" Background="#FFF3E0" CornerRadius="8" Width="180" Height="80" BorderBrush="#FFB74D" BorderThickness="1">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE9D2;" FontSize="28" Foreground="#F57C00" Margin="0,0,8,0"/>
+                                    <StackPanel>
+                                        <TextBlock Text="{Binding Name}" FontWeight="Bold"/>
+                                        <TextBlock Text="{Binding Code}" FontSize="12" Foreground="#607D8B"/>
+                                        <TextBlock Text="{Binding Type}" FontSize="12" Foreground="#607D8B"/>
+                                        <TextBlock Text="{Binding Balance, StringFormat=C}" FontSize="13" Foreground="#D84315"/>
+                                    </StackPanel>
+                                </StackPanel>
+                                <Border.ContextMenu>
+                                    <ContextMenu>
+                                        <MenuItem Header="Edit" />
+                                        <MenuItem Header="Delete" Click="DeleteAccount_ContextMenu_Click" />
+                                        <MenuItem Header="View Transactions" />
+                                    </ContextMenu>
+                                </Border.ContextMenu>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+                <!-- Add similar blocks for Equity, Income, Expenses as needed -->
+            </StackPanel>
+        </ScrollViewer>
+        <!-- Add account controls -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,12,0,0" HorizontalAlignment="Left">
+            <TextBox x:Name="AcctCodeBox" Width="80" Margin="0,0,8,0" ToolTip="Code" />
+            <TextBox x:Name="AcctNameBox" Width="180" Margin="0,0,8,0" ToolTip="Name" />
+            <ComboBox x:Name="AcctTypeCombo" Width="120" Margin="0,0,8,0">
+                <ComboBoxItem>Asset</ComboBoxItem>
+                <ComboBoxItem>Liability</ComboBoxItem>
+                <ComboBoxItem>Equity</ComboBoxItem>
+                <ComboBoxItem>Income</ComboBoxItem>
+                <ComboBoxItem>Expense</ComboBoxItem>
+            </ComboBox>
+            <Button Content="Add Account" Click="OnAddAccount" />
+        </StackPanel>
+    </Grid>
+</UserControl>

@@ -1,0 +1,124 @@
+[log cleared]
+[Smoke] OK: ExpressBooks.AccountantApp.Views.AccountingView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.AuditLogView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.BankAccountsView
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.BankHistoryWindow => System.MissingMethodException: Cannot dynamically create an instance of type 'ExpressBooks.AccountantApp.Views.BankHistoryWindow'. Reason: No parameterless constructor defined.
+   at System.RuntimeType.ActivatorCache..ctor(RuntimeType rt)
+   at System.RuntimeType.CreateInstanceDefaultCtor(Boolean publicOnly, Boolean wrapExceptions)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 126
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.BankImportPreviewWindow => System.MissingMethodException: Cannot dynamically create an instance of type 'ExpressBooks.AccountantApp.Views.BankImportPreviewWindow'. Reason: No parameterless constructor defined.
+   at System.RuntimeType.ActivatorCache..ctor(RuntimeType rt)
+   at System.RuntimeType.CreateInstanceDefaultCtor(Boolean publicOnly, Boolean wrapExceptions)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 126
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.BankRuleWindow => System.MissingMethodException: Cannot dynamically create an instance of type 'ExpressBooks.AccountantApp.Views.BankRuleWindow'. Reason: No parameterless constructor defined.
+   at System.RuntimeType.ActivatorCache..ctor(RuntimeType rt)
+   at System.RuntimeType.CreateInstanceDefaultCtor(Boolean publicOnly, Boolean wrapExceptions)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 126
+[Smoke] OK: ExpressBooks.AccountantApp.Views.ChartOfAccountsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.ClientsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.CompaniesView
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.CompanyWorkspaceView => System.MissingMethodException: Cannot dynamically create an instance of type 'ExpressBooks.AccountantApp.Views.CompanyWorkspaceView'. Reason: No parameterless constructor defined.
+   at System.RuntimeType.ActivatorCache..ctor(RuntimeType rt)
+   at System.RuntimeType.CreateInstanceDefaultCtor(Boolean publicOnly, Boolean wrapExceptions)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 126
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.ErrorView => System.MissingMethodException: Cannot dynamically create an instance of type 'ExpressBooks.AccountantApp.Views.ErrorView'. Reason: No parameterless constructor defined.
+   at System.RuntimeType.ActivatorCache..ctor(RuntimeType rt)
+   at System.RuntimeType.CreateInstanceDefaultCtor(Boolean publicOnly, Boolean wrapExceptions)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 126
+[Smoke] OK: ExpressBooks.AccountantApp.Views.FileExchangeView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.ImportLogWindow
+[Smoke] OK: ExpressBooks.AccountantApp.Views.InvitationsView
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.JournalPreviewWindow => System.MissingMethodException: Cannot dynamically create an instance of type 'ExpressBooks.AccountantApp.Views.JournalPreviewWindow'. Reason: No parameterless constructor defined.
+   at System.RuntimeType.ActivatorCache..ctor(RuntimeType rt)
+   at System.RuntimeType.CreateInstanceDefaultCtor(Boolean publicOnly, Boolean wrapExceptions)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 126
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.ModifyDateWindow => System.MissingMethodException: Cannot dynamically create an instance of type 'ExpressBooks.AccountantApp.Views.ModifyDateWindow'. Reason: No parameterless constructor defined.
+   at System.RuntimeType.ActivatorCache..ctor(RuntimeType rt)
+   at System.RuntimeType.CreateInstanceDefaultCtor(Boolean publicOnly, Boolean wrapExceptions)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 126
+[Smoke] OK: ExpressBooks.AccountantApp.Views.PayrollView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.SettingsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.TransactionsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.DashboardView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.AccountingView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.AuditLogView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.BankAccountsView
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.BankHistoryWindow => System.MissingMethodException: No parameterless ctor and DI resolution failed: Unable to resolve service for type 'System.String' while attempting to activate 'ExpressBooks.AccountantApp.Views.BankHistoryWindow'.
+ ---> System.InvalidOperationException: Unable to resolve service for type 'System.String' while attempting to activate 'ExpressBooks.AccountantApp.Views.BankHistoryWindow'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 137
+   --- End of inner exception stack trace ---
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 141
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.BankImportPreviewWindow => System.MissingMethodException: No parameterless ctor and DI resolution failed: Unable to resolve service for type 'System.String' while attempting to activate 'ExpressBooks.AccountantApp.Views.BankImportPreviewWindow'.
+ ---> System.InvalidOperationException: Unable to resolve service for type 'System.String' while attempting to activate 'ExpressBooks.AccountantApp.Views.BankImportPreviewWindow'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 137
+   --- End of inner exception stack trace ---
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 141
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.BankRuleWindow => System.MissingMethodException: No parameterless ctor and DI resolution failed: Unable to resolve service for type 'System.String' while attempting to activate 'ExpressBooks.AccountantApp.Views.BankRuleWindow'.
+ ---> System.InvalidOperationException: Unable to resolve service for type 'System.String' while attempting to activate 'ExpressBooks.AccountantApp.Views.BankRuleWindow'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 137
+   --- End of inner exception stack trace ---
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 141
+[Smoke] OK: ExpressBooks.AccountantApp.Views.ChartOfAccountsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.ClientsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.CompaniesView
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.CompanyWorkspaceView => System.MissingMethodException: No parameterless ctor and DI resolution failed: Unable to resolve service for type 'System.String' while attempting to activate 'ExpressBooks.AccountantApp.Views.CompanyWorkspaceView'.
+ ---> System.InvalidOperationException: Unable to resolve service for type 'System.String' while attempting to activate 'ExpressBooks.AccountantApp.Views.CompanyWorkspaceView'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 137
+   --- End of inner exception stack trace ---
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 141
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.ErrorView => System.MissingMethodException: No parameterless ctor and DI resolution failed: Unable to resolve service for type 'System.String' while attempting to activate 'ExpressBooks.AccountantApp.Views.ErrorView'.
+ ---> System.InvalidOperationException: Unable to resolve service for type 'System.String' while attempting to activate 'ExpressBooks.AccountantApp.Views.ErrorView'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 137
+   --- End of inner exception stack trace ---
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 141
+[Smoke] OK: ExpressBooks.AccountantApp.Views.FileExchangeView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.ImportLogWindow
+[Smoke] OK: ExpressBooks.AccountantApp.Views.InvitationsView
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.JournalPreviewWindow => System.MissingMethodException: No parameterless ctor and DI resolution failed: Unable to resolve service for type 'System.Int64' while attempting to activate 'ExpressBooks.AccountantApp.Views.JournalPreviewWindow'.
+ ---> System.InvalidOperationException: Unable to resolve service for type 'System.Int64' while attempting to activate 'ExpressBooks.AccountantApp.Views.JournalPreviewWindow'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 137
+   --- End of inner exception stack trace ---
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 141
+[Smoke] ERROR: ExpressBooks.AccountantApp.Views.ModifyDateWindow => System.MissingMethodException: No parameterless ctor and DI resolution failed: Unable to resolve service for type 'System.String' while attempting to activate 'ExpressBooks.AccountantApp.Views.ModifyDateWindow'.
+ ---> System.InvalidOperationException: Unable to resolve service for type 'System.String' while attempting to activate 'ExpressBooks.AccountantApp.Views.ModifyDateWindow'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ConstructorMatcher.CreateInstance(IServiceProvider provider)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.CreateInstance(IServiceProvider provider, Type instanceType, Object[] parameters)
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 137
+   --- End of inner exception stack trace ---
+   at ExpressBooks.AccountantApp.App.SmokeTestViews() in C:\Users\anas_\OneDrive\00\Accounting Firm\src\ExpressBooks.AccountantApp\App.xaml.cs:line 141
+[Smoke] OK: ExpressBooks.AccountantApp.Views.PayrollView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.SettingsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.TransactionsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.DashboardView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.AccountingView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.AuditLogView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.BankAccountsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.BankHistoryWindow
+[Smoke] OK: ExpressBooks.AccountantApp.Views.BankImportPreviewWindow
+[Smoke] OK: ExpressBooks.AccountantApp.Views.BankRuleWindow
+[Smoke] OK: ExpressBooks.AccountantApp.Views.ChartOfAccountsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.ClientsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.CompaniesView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.CompanyWorkspaceView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.ErrorView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.FileExchangeView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.ImportLogWindow
+[Smoke] OK: ExpressBooks.AccountantApp.Views.InvitationsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.JournalPreviewWindow
+[Smoke] OK: ExpressBooks.AccountantApp.Views.ModifyDateWindow
+[Smoke] OK: ExpressBooks.AccountantApp.Views.PayrollView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.SettingsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.TransactionsView
+[Smoke] OK: ExpressBooks.AccountantApp.Views.DashboardView
